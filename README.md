@@ -2,7 +2,7 @@
 
 > 一个约 **630 行代码**、实现 **ReAct** 思想的极简 Agent。
 
-参考 [Mini-Agent](../Mini-Agent) 剥离所有非核心功能（MCP / ACP / Skills / 日志 / 重试 / 配置系统 / token 总结……），只保留 ReAct 的本质：
+参考 [Mini-Agent](https://github.com/MiniMax-AI/Mini-Agent) 剥离所有非核心功能（MCP / ACP / Skills / 日志 / 重试 / 配置系统 / token 总结……），只保留 ReAct 的本质：
 
 ```
 Thought  →  Action  →  Observation  →  Thought  →  …  →  Final Answer
